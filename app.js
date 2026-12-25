@@ -124,10 +124,10 @@ const CASE_STUDIES = [
   },
   {
     id: "steach",
-    tracks: ["fullstack", "ai"],
-    title: "Steach Platform — Visual Engineering Studios, Compilers & Rust SSO",
+    tracks: ["mobile", "fullstack", "ai"],
+    title: "Steach Platform — Scrib, Rig, Blueprint Compilers & Rust SSO",
     summary:
-      "837-commit multi-product monorepo unifying Scrib (.tsp UI compiler + Flutter sandbox), Rig (.rig Serverpod/Fastify compiler), Blueprint (Product IR + Hosted Remote MCP), Aegil, and Rust Argon2id OIDC/SSO.",
+      "837-commit multi-product monorepo unifying Scrib (scrib.steach.dev — .tsp UI compiler + Flutter sandbox), Rig (rig.steach.dev — .rig Serverpod/Fastify compiler + RBAC simulator), Blueprint (Hosted Remote MCP), Aegil, and Rust Argon2id OIDC/SSO.",
     tags: ["Rust / Axum", "React / Vite", "Dart Compilers", "Serverpod", "Node / Fastify", "OIDC / SSO"],
     diagram: `                  [steach-auth: Rust/Axum + Postgres 16 + Argon2id + OIDC/SSO]
                                                │
@@ -146,10 +146,13 @@ const CASE_STUDIES = [
     challenges:
       "Keeping codegen template packs independently versioned and conformance-tested while orchestrating multi-language builds across Dart, Rust, and TypeScript.",
     outcome:
-      "Consolidated 4 products and 6 shared modules across 837 commits with live public showcase at steach.dev and Aegil documentation at docs.steachide.com.",
+      "Consolidated 4 products and 6 shared modules across 837 commits with live public studios at scrib.steach.dev, rig.steach.dev, blueprint.steach.dev, and steach.dev, plus Aegil docs at docs.steachide.com.",
     links: [
+      { label: "Scrib (scrib.steach.dev)", url: "https://scrib.steach.dev" },
+      { label: "Rig (rig.steach.dev)", url: "https://rig.steach.dev" },
+      { label: "Blueprint (blueprint.steach.dev)", url: "https://blueprint.steach.dev" },
       { label: "steach.dev", url: "https://steach.dev" },
-      { label: "Aegil Docs (docs.steachide.com)", url: "https://docs.steachide.com" }
+      { label: "Aegil Docs", url: "https://docs.steachide.com" }
     ]
   },
   {
